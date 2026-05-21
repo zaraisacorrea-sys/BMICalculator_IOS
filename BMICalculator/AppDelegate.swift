@@ -1,10 +1,3 @@
-//
-//  AppDelegate.swift
-//  BMICalculator
-//
-//  Created by Tardes on 20/5/26.
-//
-
 import UIKit
 
 @main
