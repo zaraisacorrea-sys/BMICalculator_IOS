@@ -62,6 +62,7 @@ class MainViewController: UIViewController {
         case ..<18.5:
             resultDescriptionLabel.text = "Underweight"
             resultDescriptionLabel.textColor = UIColor.bmiUnderweight
+            resultLabel.textColor
         case 18.5..<25:
             resultDescriptionLabel.text = "Normal weight"
             resultDescriptionLabel.textColor = UIColor.bmiNormalWeight
